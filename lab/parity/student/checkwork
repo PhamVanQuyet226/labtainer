@@ -1,0 +1,17 @@
+
+import sys
+
+sol = open("solution.txt").read().strip().splitlines()
+
+user_file = input("Enter result file: ")
+usr = open(user_file).read().strip().splitlines()
+
+score=0
+for i in range(len(sol)):
+    if i < len(usr) and usr[i].strip()==sol[i].strip():
+        print("Task",i+1,"OK")
+        score+=1
+    else:
+        print("Task",i+1,"WRONG")
+
+print("PASS" if score==len(sol) else "FAIL")

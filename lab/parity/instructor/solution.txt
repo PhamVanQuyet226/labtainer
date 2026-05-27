@@ -1,0 +1,5 @@
+Task 1: HELLO
+Task 2: 2
+Task 3: 1024
+Task 4: Bit error affects message
+Task 5: LSB is fragile, parity is more robust
